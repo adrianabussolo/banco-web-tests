@@ -3,6 +3,7 @@ describe('Login', () => {
 beforeEach(() => {
   //Arrange - preparação
  cy.visit('http://localhost:4000')
+ cy.visit(Cypress.env('URL'))
 
 })
 
