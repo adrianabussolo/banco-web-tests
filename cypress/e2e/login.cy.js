@@ -1,3 +1,4 @@
+
 describe('Login', () => {
 beforeEach(() => {
   //Arrange - preparação
@@ -21,7 +22,7 @@ beforeEach(() => {
        
     // Act ações
     cy.get('#username').click().type('julio.lima')
-    cy.get('#senha').click().type('22')
+    cy.get('#senha').click().type('654321')
     cy.contains('button', 'Entrar').click()
 
     //Assert - procure o h4 que tenha o texto 'Realizar Transferência' e qdo ele encontrar, fique visivel
