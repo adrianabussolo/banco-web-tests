@@ -23,7 +23,7 @@ beforeEach(() => {
   })
   
   
-   it('Login com dados inválidos deve apresentar mensagem de erro', () => {
+  it('Login com dados inválidos deve apresentar mensagem de erro', () => {
        
     // Act ações
      //cy.get('credenciais').then(credenciais => {
@@ -31,12 +31,15 @@ beforeEach(() => {
       cy.visit('/')
       cy.get('#username').click().type(credenciais.invalida.usuario)
       cy.get('#senha').click().type(credenciais.invalida.senha)
-   
+   })
 
-    cy.contains('button', 'Entrar').click()
+    //cy.contains('button', 'Entrar').click()
+
+   
 
     //Assert - procure o h4 que tenha o texto 'Realizar Transferência' e qdo ele encontrar, fique visivel
     cy.get('.toast').should('have.text', 'Erro no login. Tente novamente.')
 })
+
   })
-})
+ 
