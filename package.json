@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "cypress run",   
+    "test": "cypress run",
     "test-prod": "cypress run",
     "test-qa": "cypress run",
     "cy:headed": "cypress run --headed",
@@ -22,6 +22,7 @@
   },
   "homepage": "https://github.com/adrianabussolo/banco-web-tests#readme",
   "devDependencies": {
-    "cypress": "^15.4.0"
+    "cypress": "^15.4.0",
+    "cypress-mochawesome-reporter": "^4.0.2"
   }
 }
